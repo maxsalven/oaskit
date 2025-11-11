@@ -39,6 +39,12 @@ defmodule OskissueWeb do
     quote do
       use Phoenix.Controller, formats: [:html, :json]
 
+      # Add Oaskit controller macros
+      use Oaskit.Controller
+
+      # Add the validation plug
+      plug Oaskit.Plugs.ValidateRequest
+
       use Gettext, backend: OskissueWeb.Gettext
 
       import Plug.Conn
