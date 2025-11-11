@@ -13,7 +13,7 @@ defmodule OskissueWeb.RestApi.ApiSpec do
         description: "Main HTTP API for My App"
       },
       servers: [Server.from_config(:oskissue, OskissueWeb.Endpoint)],
-      paths: Paths.from_router(OskissueWeb.Router, filter: &String.starts_with?(&1.path, "/api/"))
+      paths: Paths.from_router(OskissueWeb.RestApi.Router)
     }
   end
 end

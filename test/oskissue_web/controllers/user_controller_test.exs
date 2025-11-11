@@ -2,7 +2,7 @@ defmodule OskissueWeb.UserControllerTest do
   use OskissueWeb.ConnCase, async: true
 
   defp valid_response(conn, status) do
-    Oaskit.Test.valid_response(OskissueWeb.ApiSpec, conn, status)
+    Oaskit.Test.valid_response(OskissueWeb.RestApi.ApiSpec, conn, status)
   end
 
   test "success", %{conn: conn} do
