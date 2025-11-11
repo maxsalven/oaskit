@@ -1,4 +1,4 @@
-defmodule OskissueWeb.UserController do
+defmodule OskissueWeb.RestApi.UserController do
   use OskissueWeb, :controller
 
   @user_schema %{

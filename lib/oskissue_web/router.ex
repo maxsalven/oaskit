@@ -3,13 +3,12 @@ defmodule OskissueWeb.Router do
 
   pipeline :api do
     plug :accepts, ["json"]
-    plug Oaskit.Plugs.SpecProvider, spec: OskissueWeb.ApiSpec
   end
 
-  scope "/api", OskissueWeb do
+  scope "/api" do
     pipe_through :api
 
-    post "/create", UserController, :create
+    forward "/", OskissueWeb.RestApi.Router
   end
 
   # Enable LiveDashboard and Swoosh mailbox preview in development

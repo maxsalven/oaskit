@@ -1,4 +1,4 @@
-defmodule OskissueWeb.ApiSpec do
+defmodule OskissueWeb.RestApi.ApiSpec do
   alias Oaskit.Spec.Paths
   alias Oaskit.Spec.Server
   use Oaskit
